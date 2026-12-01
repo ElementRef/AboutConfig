@@ -10,12 +10,6 @@ jobs:
   build-deploy:
     runs-on: macos-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-        with:
-          show-progress: true
-          fetch-depth: 1
-
       # https://raw.githubusercontent.com/lonecale/Rules/main/.github/workflows/Build.yml
       - name: Setup Custom TLS Flags for Curl
         run: |
