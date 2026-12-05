@@ -46,6 +46,8 @@ jobs:
       - name: Prepare Kelee Resources
         run: |
           mkdir -p ./resources
+          curl -f -sS -L -A "Loon/991 CFNetwork/3896.100.1.1.1 Darwin/27.0.0" $TLS_FLAGS -H "Accept-Language: en-us" -o ./resources/AI.lsr https://kelee.one/Tool/Loon/Lsr/AI.lsr || echo "Skipped: AI.lsr"
+          curl -f -sS -L -A "Loon/991 CFNetwork/3896.100.1.1.1 Darwin/27.0.0" $TLS_FLAGS -H "Accept-Language: en-us" -o ./resources/PCDN.lsr https://kelee.one/Tool/Loon/Lsr/PCDN.lsr || echo "Skipped: PCDN.lsr"
           curl -f -sS -L -A "Loon/991 CFNetwork/3896.100.1.1.1 Darwin/27.0.0" $TLS_FLAGS -H "Accept-Language: en-us" -o ./resources/Block_HTTPDNS.lpx https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx || echo "Skipped: Block_HTTPDNS.lpx"
           curl -f -sS -L -A "Loon/991 CFNetwork/3896.100.1.1.1 Darwin/27.0.0" $TLS_FLAGS -H "Accept-Language: en-us" -o ./resources/BlockAdvertisers.lpx https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx || echo "Skipped: BlockAdvertisers.lpx"
           curl -f -sS -L -A "Loon/991 CFNetwork/3896.100.1.1.1 Darwin/27.0.0" $TLS_FLAGS -H "Accept-Language: en-us" -o ./resources/Prevent_DNS_Leaks.lpx https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx || echo "Skipped: Prevent_DNS_Leaks.lpx"
@@ -126,12 +128,16 @@ jobs:
             --rawfile b ./resources/BlockAdvertisers.lpx \
             --rawfile c ./resources/Prevent_DNS_Leaks.lpx \
             --rawfile d ./resources/Remove_Ads_By_Kelee.lpx \
+            --rawfile e ./resources/AI.lsr \
+            --rawfile f ./resources/PCDN.lsr \
             '{
               files: {
                 "Block_HTTPDNS.lpx": {content: $a},
                 "BlockAdvertisers.lpx": {content: $b},
                 "Prevent_DNS_Leaks.lpx": {content: $c},
-                "Remove_Ads_By_Kelee.lpx": {content: $d}
+                "Remove_Ads_By_Kelee.lpx": {content: $d},
+                "AI.lsr": {content: $e},
+                "PCDN.lsr": {content: $f}
               }
             }' |
           curl --fail-with-body --silent --show-error \

@@ -698,6 +698,7 @@ const RESOURCES = {
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_FIREHOL_GIST_ID}/raw/FireHOL_WebClient.conf`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/Block_HTTPDNS.lpx`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/BlockAdvertisers.lpx`,
+      `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/PCDN.lsr`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/Remove_Ads_By_Kelee.lpx`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_SPAMHAUS_GIST_ID}/raw/Spamhaus_Drop_V4.txt`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_SPAMHAUS_GIST_ID}/raw/Spamhaus_Drop_V6.txt`,
@@ -785,6 +786,7 @@ const RESOURCES = {
   OPENAIMIXTURE: {
     FILENAME: 'element.ref.openai.mixture.ini',
     SRC: [
+      `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/AI.lsr`,
       'https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list',
       'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list',
       'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BardAI/BardAI.list',

@@ -114,6 +114,7 @@
 - [@lonecale](https://github.com/lonecale/Rules)
 - [@LoopDns](https://github.com/LoopDns/Fuck-you-MIUI)
 - [@Loyalsoldier](https://github.com/Loyalsoldier/surge-rules)
+- [@luestr](https://github.com/luestr/ProxyResource)
 - [@malware-filter](https://gitlab.com/malware-filter/urlhaus-filter)
 - [@missuo](https://github.com/missuo/ASN-China)
 - [@Moli-X](https://github.com/Moli-X/Resources)
