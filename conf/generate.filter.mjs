@@ -695,7 +695,6 @@ const RESOURCES = {
   REJECTMIXTURE: {
     FILENAME: 'element.ref.reject.mixture.ini',
     SRC: [
-      'https://loon.103516.xyz/Rule/PCDN.lsr',
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_FIREHOL_GIST_ID}/raw/FireHOL_WebClient.conf`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/Block_HTTPDNS.lpx`,
       `https://gist.githubusercontent.com/ElementRef/${process.env.GH_KELEE_GIST_ID}/raw/BlockAdvertisers.lpx`,
@@ -786,7 +785,6 @@ const RESOURCES = {
   OPENAIMIXTURE: {
     FILENAME: 'element.ref.openai.mixture.ini',
     SRC: [
-      'https://loon.103516.xyz/Rule/AI.lsr',
       'https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list',
       'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list',
       'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BardAI/BardAI.list',
