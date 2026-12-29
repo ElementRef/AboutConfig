@@ -1012,6 +1012,7 @@ function mapMixture(text = '') {
   // 删除注释
   if (
     textPure.startsWith('"^ht') ||
+    textPure.includes(':-') ||
     textPure.endsWith('.arpa') ||
     textTemp.includes('-NO-DROP') ||
     textTemp.includes('acl4.ssr') ||
